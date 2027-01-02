@@ -39,13 +39,13 @@ th,td{padding:7px 4px;border-bottom:1px solid #ddd;white-space:nowrap}
 th{font-weight:500}
 tbody th{font-weight:400}
 thead th:first-child[rowspan],tbody th{color:#686868}
-thead th[colspan]{border:0;padding-bottom:0}
+thead th[colspan="3"]{border:0;padding-bottom:0}
 thead tr+tr th{padding-top:0}
 tbody th,thead th[rowspan]:first-child{position:sticky;left:0;background:white}
 .note>div{width:min(72ch,calc(100vw - 48px));max-width:calc(100cqw - 16px);position:sticky;left:4px}
 th,td{text-align:left}
 thead th{vertical-align:bottom}
-.high{color:#7626bc;font-weight:650}
+.high{color:#c1121f;font-weight:650}
 button{color:inherit;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
 table button::after{content:"▸";display:inline-block;margin-left:.3em}
 button[aria-expanded=true]::after{transform:rotate(90deg)}
@@ -65,7 +65,7 @@ thead{border-bottom:1px solid black}
 <label><input type="radio" name="view" value="reading" autocomplete="off"><span>Текст</span></label>
 </div></header>
 <section id="grid"><table><thead>
-<tr><th rowspan="2">Дата</th><th rowspan="2">Вода,<br>мл</th><th colspan="3">Мразотность 😈</th><th rowspan="2" aria-label="Писала дома">💧 дома</th><th rowspan="2" aria-label="Какала дома">💩 дома</th><th rowspan="2" aria-label="Писала на улице">💧 на улице</th><th rowspan="2" aria-label="Какала на улице">💩 на улице</th><th rowspan="2">Сон</th><th rowspan="2">Здоровье</th><th rowspan="2">Звуки<br>из 10</th></tr>
+<tr><th rowspan="2">Дата</th><th rowspan="2">Вода,<br>мл</th><th colspan="3">Мразотность 😈</th><th rowspan="2" colspan="2">Дома</th><th rowspan="2" colspan="2">На улице</th><th rowspan="2">Сон</th><th rowspan="2">Здоровье</th><th rowspan="2">Звуки<br>из 10</th></tr>
 <tr><th>Утро</th><th>День</th><th>Вечер</th></tr>
 </thead><tbody>
 <tr><th scope="row"><button type="button" aria-controls="note-2027-01-02-day" aria-expanded="false" title="Запись за день" aria-label="2 янв, Запись за день, 2 янв">2 янв</button></th><td></td><td><button type="button" aria-controls="note-2027-01-02-morning" aria-expanded="false" title="Утренняя прогулка" aria-label="2 янв, Утренняя прогулка, 6">6</button></td><td></td><td></td><td><button type="button" aria-controls="note-2027-01-02-pee" aria-expanded="false" title="Писала дома" aria-label="2 янв, Писала дома, 💧💧"><span role="img" aria-label="2">💧💧</span></button></td><td><button type="button" aria-controls="note-2027-01-02-stool" aria-expanded="false" title="Какала дома" aria-label="2 янв, Какала дома, 💩👅">💩👅</button></td><td><button type="button" aria-controls="note-2027-01-02-walk_pee" aria-expanded="false" title="Писала на прогулке" aria-label="2 янв, Писала на прогулке, 💧💧"><span role="img" aria-label="2">💧💧</span></button></td><td><button type="button" aria-controls="note-2027-01-02-walk_stool" aria-expanded="false" title="Какала на прогулке" aria-label="2 янв, Какала на прогулке, 💩"><span role="img" aria-label="1">💩</span></button></td><td><button type="button" aria-controls="note-2027-01-02-sleep" aria-expanded="false" title="Сон" aria-label="2 янв, Сон, После 07:00">После 07:00</button></td><td><button type="button" aria-controls="note-2027-01-02-health" aria-expanded="false" title="Здоровье" aria-label="2 янв, Здоровье, Атаракс">Атаракс</button></td><td><button type="button" aria-controls="note-2027-01-02-sound" aria-expanded="false" title="Звуки" aria-label="2 янв, Звуки, 9 → 7 · 6"><span class="high">9</span> → <span class="high">7</span> · 6</button></td></tr>
